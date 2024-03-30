@@ -1,0 +1,6 @@
+C:\Users\devpc\source\repos\WinDirector\WinDirector\bin\Debug\WinDirector.dll
+C:\Users\devpc\source\repos\WinDirector\WinDirector\bin\Debug\WinDirector.pdb
+C:\Users\devpc\source\repos\WinDirector\WinDirector\obj\Debug\WinDirector.csproj.AssemblyReference.cache
+C:\Users\devpc\source\repos\WinDirector\WinDirector\obj\Debug\WinDirector.csproj.CoreCompileInputs.cache
+C:\Users\devpc\source\repos\WinDirector\WinDirector\obj\Debug\WinDirector.dll
+C:\Users\devpc\source\repos\WinDirector\WinDirector\obj\Debug\WinDirector.pdb
